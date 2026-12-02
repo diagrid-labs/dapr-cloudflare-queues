@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> See the [Cloudflare Queues binding](https://docs.dapr.io/reference/components-reference/supported-bindings/cloudflare-queues/) in the Dapr docs.
+
 # Event-driven applications with Cloudflare queues and Dapr
 
 This repository contains a sample application that demonstrates how to use [Cloudflare Queues](https://developers.cloudflare.com/queues/) and [Dapr](https://dapr.io/) to build an event-driven application.
